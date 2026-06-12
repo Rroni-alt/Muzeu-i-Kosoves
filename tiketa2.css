@@ -1,0 +1,56 @@
+.payment-details {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+  }
+  
+  .payment-details h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+  }
+  
+  .form-group1 {
+    margin-bottom: 1.5rem;
+    position: relative;
+    border-bottom: white 2px solid;
+
+  }
+  
+  label {
+    display: block;
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 0.5rem;
+  }
+  
+  input {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #000;
+    padding: 5px 0;
+    font-size: 1.1rem;
+    color: #333;
+    outline: none;
+    background: transparent;
+  }
+  
+  input::placeholder {
+    color: white;
+  }
+  
+  input:focus {
+    border-bottom-color: white;
+    color: white;
+  }
+  
+  .form-row {
+    display: flex;
+    gap: 2rem;
+  }
+  
+  .form-row .form-group1 {
+    flex: 1;
+  }
+  
